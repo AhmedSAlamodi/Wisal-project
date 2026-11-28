@@ -36,8 +36,7 @@ export const API_BASE_URL = '/api/reports';
 export const STAFF_API_BASE_URL = '/api/staff';
 
 /** الرقم الرسمي لمنصة «وصال الجامعي» */
-export const OFFICIAL_WHATSAPP_NUMBER = '967734918671';
-export const OFFICIAL_WHATSAPP_DISPLAY = '734918671';
+export const OFFICIAL_WHATSAPP_NUMBER = '967779145106';
 
 export const DEMO_FACULTY_PASSCODES: Record<UniversityFaculty, string> = {
   'كلية الطب والعلوم الصحية': '1001',
@@ -422,7 +421,7 @@ export function formatPhoneForDisplay(phone: string): string {
 }
 
 /**
- * رابط مراسلة الرقم الرسمي لمنصة «وصال الجامعي» (967734918671)
+ * رابط مراسلة الرقم الرسمي لمنصة «وصال الجامعي» عبر واتساب
  */
 export function buildOfficialWhatsAppUrl(report?: LostReport): string {
   const message = report

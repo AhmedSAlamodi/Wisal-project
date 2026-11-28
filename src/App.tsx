@@ -16,7 +16,6 @@ import {
   clearInMemoryStaffToken,
   hasInMemoryStaffToken,
   isUsingLocalFallback,
-  OFFICIAL_WHATSAPP_DISPLAY,
   readMyReportEntries,
   readStudentProfile,
   removeMyReportEntry,
@@ -692,12 +691,11 @@ export default function App() {
               href={buildOfficialWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="تواصل مع وصال عبر واتساب"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] rounded-lg border border-[#E2E8F0] bg-[#F5F7FA] hover:bg-slate-200/60 text-[#0F2942] text-xs font-semibold transition-all active:scale-[0.99] whitespace-nowrap shrink-0"
             >
               <MessageCircle className="w-3.5 h-3.5 text-[#166534] shrink-0" strokeWidth={1.6} aria-hidden="true" />
-              <span className="tabular-nums">
-                واتساب وصال الرسمي: {OFFICIAL_WHATSAPP_DISPLAY}
-              </span>
+              <span>تواصل مع وصال</span>
             </a>
 
             <button
